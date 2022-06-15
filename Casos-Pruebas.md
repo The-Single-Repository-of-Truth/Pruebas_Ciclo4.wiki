@@ -1,3 +1,6 @@
 Link de casos de pruebas: https://docs.google.com/spreadsheets/d/11YedCHZQdFhj_5WebzxJTRFISpTRBEUv/edit?usp=sharing&ouid=105907446352565516886&rtpof=true&sd=true
 
-![pruebas](https://user-images.githubusercontent.com/69830966/173925950-e0138aea-211c-4a21-a7b3-32faf59964c8.png)
+<img width="1610" alt="Captura de Pantalla 2022-06-15 a la(s) 18 13 03" src="https://user-images.githubusercontent.com/39806327/173957391-9df98a80-216c-4d91-a0db-096bde72992a.png">
+<img width="1611" alt="Captura de Pantalla 2022-06-15 a la(s) 18 13 27" src="https://user-images.githubusercontent.com/39806327/173957427-7668815e-3c41-48eb-9b26-c0de12a9db9d.png">
+<img width="1346" alt="Captura de Pantalla 2022-06-15 a la(s) 18 13 55" src="https://user-images.githubusercontent.com/39806327/173957473-e6831573-c51d-4752-90d2-2524a5d73418.png">
+
